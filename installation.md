@@ -1,0 +1,1 @@
+Please places the bat file in the C:\Users directory. Then run it to clean up all of the users files
